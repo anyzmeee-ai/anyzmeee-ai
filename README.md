@@ -60,7 +60,7 @@ reach_me:  anyzmeee@gmail.com
 ### 💭 Pit Stop Quote
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quoteColor=e5e7eb&authorColor=d11a1c&symbolColor=a70d0f&backgroundColor=0d1117&border=false" alt="Random Dev Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark&quoteColor=e5e7eb&authorColor=d11a1c&symbolColor=a70d0f&backgroundColor=0d1117" alt="Random Dev Quote" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a70d0f,25:92110e,60:540908,100:0d1117&height=110&section=footer" width="100%" alt="footer wave" />
