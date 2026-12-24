@@ -1,21 +1,66 @@
-# 💫 About Me:
-Hi! I'm Ziand, i love to building things with Laravel, Flutter & Python. Debugging by day, sim racing by night.<br>
+<div align="center">
 
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7f1d1d,100:ef4444&height=200&section=header&text=ziand.&fontSize=64&fontColor=f8fafc&fontAlignY=38&desc=Debugging%20by%20day%20%E2%80%A2%20Sim%20racing%20by%20night&descAlignY=60&descSize=18&descColor=fecaca&animation=fadeIn" width="100%" alt="ziand. header banner" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/im.zdne) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@ziand.im) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ImaduddinZidane) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anyzmeee@gmail.com) 
+<!-- Animated Typing Tagline -->
+<a href="https://github.com/anyzmeee-ai">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=F87171&center=true&vCenter=true&width=520&lines=Laravel+%26+PHP+Web+Developer;Flutter+%26+Dart+Mobile+Builder;Python+Tinkerer+%26+Sim+Racer" alt="Typing SVG" />
+</a>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=anyzmeee-ai&theme=merko&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=anyzmeee-ai&theme=merko&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=anyzmeee-ai&theme=merko&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<br />
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
+<!-- Socials & Views -->
+<p align="center">
+  <a href="https://instagram.com/im.zdne"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://tiktok.com/@ziand.im"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://x.com/ImaduddinZidane"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:anyzmeee@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=anyzmeee-ai&label=PROFILE+VIEWS&color=ef4444&style=for-the-badge" alt="Profile views" />
+</p>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=anyzmeee-ai&icon=6&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🏎️ About Me
+
+```yaml
+driver:    Ziand (anyzmeee-ai)
+focus:     Full-Stack Web & Cross-Platform Mobile
+core:      [Laravel, PHP, Flutter, Dart, Python]
+building:  E-commerce web apps & mobile REST API clients
+off_track: Sim racing & chasing cleaner lap times
+reach_me:  anyzmeee@gmail.com
+```
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=laravel,php,flutter,dart,python,tailwind,vite,js,html,css,mysql,sqlite,git,github&theme=dark&perline=7" alt="Tech stack icons" />
+</div>
+
+---
+
+### 📊 Telemetry & GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anyzmeee-ai&show_icons=true&bg_color=0d1117&title_color=ef4444&icon_color=f87171&text_color=c9d1d9&ring_color=ef4444&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anyzmeee-ai&layout=compact&langs_count=6&hide=c%2B%2B,cmake,c,swift,kotlin,objective-c&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=anyzmeee-ai&background=0d1117&border=ef4444&ring=ef4444&fire=f87171&currStreakLabel=ef4444&sideLabels=c9d1d9&dates=8b949e&stroke=1f2937&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+### 💭 Pit Stop Quote
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quoteColor=c9d1d9&authorColor=f87171&symbolColor=ef4444&backgroundColor=0d1117&border=false" alt="Random Dev Quote" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,50:7f1d1d,100:0d1117&height=110&section=footer" width="100%" alt="footer wave" />
